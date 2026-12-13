@@ -13,8 +13,8 @@ A TalkBack friendly audio and video editor. This repository is where every new b
 | | |
 |---|---|
 | Package | `com.accessible.audioeditor` |
-| Version name | 5.96 |
-| versionCode | 129 |
+| Version name | 5.97 |
+| versionCode | 130 |
 
 ## For the app
 
@@ -24,4 +24,4 @@ Installed copies can read the newest version from:
 https://api.github.com/repos/manzoorwani1998-stack/accessible-media-editor/releases/latest
 ```
 
-The JSON has `tag_name` (for example `v5.96`) and `assets[0].browser_download_url`, which is the direct APK link. Compare the tag against the installed version and offer the download when it is newer. The endpoint is public and needs no token; it is rate limited per IP, so check on launch rather than in a loop.
+The JSON has `tag_name` (for example `v5.97`) and `assets[0].browser_download_url`, which is the direct APK link. Compare the tag against the installed version and offer the download when it is newer. The endpoint is public and needs no token; it is rate limited per IP, so check on launch rather than in a loop.
